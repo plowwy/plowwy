@@ -1,37 +1,26 @@
-
 <div align="center">
-<table>
-  <tr>
-    <td align="center"><img width="390" height="140" alt="1666445273" src="https://github.com/user-attachments/assets/c21567f9-6658-453c-8b8b-628f855d3ad9" /></td>
-  </tr>
-</table>
- </div>   
- 
-<div align="center">
-
-<table>
-<tr>
-  <td valign="top">
-<div align="left">
-  <div align="center">
-    <br>
-hi I'm ѕai / ѕhampo <img src="https://64.media.tumblr.com/bc2863f06a9fa120560a0b6ea26baaa0/9a193df974cff0aa-6d/s75x75_c1/7650f4515da9d2ee2dab9e1f9b679a86e42e43fc.gifv" width="15"> <kbd> 19</kbd>
-<br>
-<code>won't int first unless friends</code> 
-<br> 
- <i>cudz are highly enc</i> . w2i prefered 
-<br>
-<kbd>dni -16</kbd> 
-    <br>
-<details>
-  <summary>𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟</summary> 
-<p align="center">
-<a href="https://farrrt.straw.page">ѕтяαω<a> ♡ <a href="https://chew.atabook.org">新вσσк<a>
-</p>
-</details>    
+  <img height="260" alt="apng_motion 1" src="https://github.com/user-attachments/assets/5be57587-b2e0-4e2b-af3d-e96cf7994ccf" />
 </div>
-   
-<td valign="top">
-<img src="https://github.com/user-attachments/assets/f748d62f-537c-40e4-8172-390241e92702" width="150" height="150">
-</td>
-</table>
+<div align="center">
+<details> 
+<summary>⠀ ⠀Ი𐑼ㅤㅤ⎯⎯⎯ </summary>
+  <br>
+<p align="center">
+sai⠀/⠀shampo⠀⊹⠀any prns,⠀9teen
+  <br>
+c+h welc,⠀w2i preferred 𑄹 
+  <br>
+  <br>
+  socially awkward⠀<img src="https://64.media.tumblr.com/ae8a7be8ff2074a4c0c0d33276e20524/81aa5d634e7e9bb3-00/s75x75_c1/2cb267df4854eba1095bcf2172bf1e1fc0207645.gifv" width="15">⠀<code>-16 dni pls</code>
+  <br>
+  always offtab,⠀i disconnect randomly 
+  <br>
+  <br>
+  <img height="30" alt="Untitled150_20261201125333" src="https://github.com/user-attachments/assets/018b8d19-8be2-4a1d-812c-f1d9d76e1b5b" />
+  <br>
+  <br>
+  <code>current interests</code> <img src="https://64.media.tumblr.com/57a9982a644b10e436a4fe6f7d3d92f6/f45916031460a0c0-7f/s100x200/8263ce289a70262b3842b24c679fcb34588000fb.webp" width="15">⠀svsss, tgcf, blood x, black butler,
+  <br>
+ final fantasy + more,⠀int freely anytime⠀♡
+</p>
+</details>
