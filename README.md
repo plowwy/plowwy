@@ -16,7 +16,7 @@ c+h welc,⠀w2i preferred 𑄹
   always offtab,⠀i disconnect randomly 
   <br>
   <br>
-  <img height="30" alt="Untitled150_20261201125333" src="https://github.com/user-attachments/assets/018b8d19-8be2-4a1d-812c-f1d9d76e1b5b" />
+  <img height="30" alt="Untitled150_20261201125333" src="https://github.com/user-attachments/assets/3b3fdcf0-f73a-4266-9450-1d9570016cac" />
   <br>
   <br>
   <code>current interests</code> <img src="https://64.media.tumblr.com/57a9982a644b10e436a4fe6f7d3d92f6/f45916031460a0c0-7f/s100x200/8263ce289a70262b3842b24c679fcb34588000fb.webp" width="15">⠀svsss, tgcf, blood x, black butler,
