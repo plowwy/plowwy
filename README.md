@@ -33,7 +33,7 @@ aftergod, true of vamp, touken ranbu, wha, bsd, mtp, <br> uma, vnc, ssmya, no ho
 
 ---
 
-<img height="155" alt="1000053567" src="https://github.com/user-attachments/assets/d935d69e-5684-4eac-b5f0-29b68d247162" />
+<img height="155" alt="Untitled151_20261207120959" src="https://github.com/user-attachments/assets/5ee46384-dfdf-4d7c-9c1d-ccc4c11ccd96" />
 
 </td>
 </tr>
