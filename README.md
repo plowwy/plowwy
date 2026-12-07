@@ -28,7 +28,7 @@ c+h⠀+⠀w2i highly encouraged !⠀ 𑄹
 <div align="center">
    <br>
 <code>current interests</code>⠀<img src="https://64.media.tumblr.com/57a9982a644b10e436a4fe6f7d3d92f6/f45916031460a0c0-7f/s100x200/8263ce289a70262b3842b24c679fcb34588000fb.webp" width="15">⠀svsss, tgcf, orv, ff, orta, bb, <br>
-aftergod, true of vamp, touken ranbu, wha, bsd, mtp, <br> uma, vnc, ssmya, no home, fragia memories +more
+aftergod, true of vamp, touken ranbu, wha, bsd, mtp, <br> uma, vnc, ssmya, no home, fragia memories,
 <br>genshit, hsr, morimens, few vns, vtubers n vkei
 
 ---
