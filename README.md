@@ -19,7 +19,7 @@ c+h⠀+⠀w2i highly encouraged !⠀ 𑄹
   <img height="30" alt="Untitled150_20261201125333" src="https://github.com/user-attachments/assets/3b3fdcf0-f73a-4266-9450-1d9570016cac" />
   <br>
   <details>
-    <summary>ㅤㅤ⎯⎯⎯ ⠀⠀<img src="https://files.catbox.moe/srnoko.jpg" width="35"></summary>
+    <summary>ㅤㅤ⎯⎯⎯ ⠀⠀<img src="https://64.media.tumblr.com/e687a81cb544051cfe1956c663a35f46/701e317ec6822ade-d2/s75x75_c1/846f7fc2704c90b4abd93e7ec2c60630993371d9.gifv" width="15"></summary>
     <p align="center" dir="auto"> 
 
 <table width="100" border="1" cellpadding="10" cellspacing="0" align="center">
